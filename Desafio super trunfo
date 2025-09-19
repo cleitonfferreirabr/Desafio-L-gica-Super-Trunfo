@@ -1,0 +1,11 @@
+typedef struct {
+    char estado[30];
+    int codigo;
+    char nome[50];
+    int populacao;
+    double pib;
+    double area;
+    int pontosTuristicos;
+    double densidadePopulacional;
+    double pibPerCapita;
+} CartaCidade;
